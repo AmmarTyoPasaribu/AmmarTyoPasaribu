@@ -1,131 +1,102 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=Ammar%20Tyo%20Pasaribu&fontSize=42&fontColor=58a6ff&fontAlignY=35&desc=Aspiring%20Developer%20%7C%20Data%20Enthusiast%20%7C%20AI%20Explorer&descSize=18&descColor=8b949e&descAlignY=55&animation=fadeIn"/>
-
-<!-- Typing SVG -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=%F0%9F%8E%93+Information+Systems+Student+%40+UNHAS;%F0%9F%92%BB+Web+Development+%7C+Data+Science+%7C+AI;%F0%9F%9A%80+Building+the+future%2C+one+commit+at+a+time" alt="Typing SVG" />
+<a href="https://ammar-tyo-pasaribu-portfolio.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" width="100%" alt="Hello world. I am Ammar Tyo Pasaribu, a Full Stack Developer combining web technology with AI and data to build smart solutions for the real world.">
+  </picture>
 </a>
 
-</div>
+<br>
 
-<!-- About Me Section -->
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
+<a href="https://ammar-tyo-pasaribu-portfolio.vercel.app"><img src="assets/link-portfolio.webp" height="72" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/ammartyopasaribu"><img src="assets/link-linkedin.webp" height="72" alt="LinkedIn"></a>
+<a href="mailto:ammar123tyo12@gmail.com"><img src="assets/link-email.webp" height="72" alt="Email"></a>
+<a href="https://www.instagram.com/ammartyo"><img src="assets/link-instagram.webp" height="72" alt="Instagram"></a>
 
-```yaml
-name: Ammar Tyo Pasaribu
-location: Makassar, Indonesia 🇮🇩
-education: Universitas Hasanuddin (UNHAS)
-major: Information Systems
-fields_of_interest:
-  - Web Development
-  - Data Science & Analytics
-  - Artificial Intelligence & Machine Learning
-  - Software Engineering
-currently_learning:
-  - Advanced Machine Learning
-  - Cloud Computing
-  - Full-Stack Development
-fun_fact: "I turn caffeine into code ☕→💻"
-```
+<h3><img src="assets/heading-about.webp" height="79" alt="About me"></h3>
 
----
+**I build web applications that think.**
 
-<!-- Tech Stack Section -->
-## 🛠️ Tech Stack
+I'm a Full Stack Developer and Information Systems graduate from Hasanuddin University, with a focus on
+web development, artificial intelligence, and data analysis. I enjoy building end-to-end web applications,
+turning data into useful insights, and learning new technologies.
 
-<div align="center">
+| 🎓 Education | 🏅 Certified | 🤝 Scholarship | 📍 Based in |
+| :---: | :---: | :---: | :---: |
+| Information Systems, Unhas<br>GPA 3.93 / 4.00 | BNSP Data Analyst<br>valid until 2028 | Bakti BCA<br>scholarship recipient | Makassar,<br>Indonesia |
 
-### 💻 Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+<h3><img src="assets/heading-projects.webp" height="79" alt="Selected projects"></h3>
 
-### 🌐 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-### ⚙️ Backend & Database
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-### 🤖 Data & AI
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-### 🔧 Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+<a href="https://github.com/AmmarTyoPasaribu/Becce"><img src="assets/project-becce.webp" width="270" alt="Becce: a talking 3D assistant that answers questions about statistics. Three.js, Python, Gemini."></a>
+<a href="https://perpustakaan-digital-bps-maros.vercel.app"><img src="assets/project-perpustakaan.webp" width="270" alt="Perpustakaan Digital BPS Maros: a digital library with 437 statistics publications about Maros. Next.js, Supabase, pdf.js."></a>
+<a href="https://monitoring-pegawai-bps-maros.vercel.app"><img src="assets/project-monitoring.webp" width="270" alt="Monitoring Pegawai BPS Maros: daily work reports for 33 employees, with recaps ready in seconds. Next.js, Supabase, ExcelJS."></a>
+<a href="https://github.com/AmmarTyoPasaribu/MarClean"><img src="assets/project-marclean.webp" width="270" alt="MarClean: a Windows app that shows what fills the disk and what is safe to delete. Rust, egui, Windows API."></a>
+<a href="https://github.com/AmmarTyoPasaribu/skripsi-website-absensi-face-recognition"><img src="assets/project-absensi-lab.webp" width="270" alt="Absensi Lab: one class photo, and everyone in the room is marked present. FastAPI, PyTorch, Next.js."></a>
+<a href="https://pettuadae-maros-mapsmar.vercel.app"><img src="assets/project-pettuadae.webp" width="270" alt="Pettuadae Maros: an open world game in a real neighbourhood, built from map data. Three.js, WebGL, OpenStreetMap."></a>
+<a href="https://marsend.vercel.app"><img src="assets/project-marsend.webp" width="270" alt="MarSend: files between phone and laptop with one scan, without a cable or an account. Rust, Tauri, WebRTC."></a>
+<a href="https://safenurse-testing-mar.vercel.app"><img src="assets/project-safenurse.webp" width="270" alt="SafeNurse: patient safety reporting for hospitals, guided by an AI assistant. Next.js, TypeScript, LLM."></a>
+<a href="https://desabangkalaloe.vercel.app"><img src="assets/project-bangkalaloe.webp" width="270" alt="Desa Bangkalaloe: the official website of a village, its history, people, and businesses. Next.js, Tailwind CSS, Motion."></a>
 
 </div>
 
----
+<details>
+<summary><b>All 24 projects, with demo and code</b></summary>
 
-<!-- GitHub Stats Section -->
-## 📊 GitHub Stats
+<br>
 
-<div align="center">
+| Project | What it does | Built with | Links |
+| :-- | :-- | :-- | :-- |
+| **Becce** | A talking 3D assistant that answers questions about Maros statistics, without touching the screen. | Three.js, Python, Gemini API | [Code](https://github.com/AmmarTyoPasaribu/Becce) |
+| **Perpustakaan Digital BPS Maros** | A digital library with 437 statistics publications about Maros, free to read and download. | Next.js 16, Supabase, Backblaze B2 | [Demo](https://perpustakaan-digital-bps-maros.vercel.app) · [Code](https://github.com/AmmarTyoPasaribu/Perpustakaan-Digital-BPS-Maros) |
+| **Monitoring Pegawai BPS Maros** | Daily work reports for 33 employees, with recaps the office leader can read in seconds. | Next.js 16, Supabase, TypeScript | [Demo](https://monitoring-pegawai-bps-maros.vercel.app) · [Code](https://github.com/AmmarTyoPasaribu/Monitoring-kegiatan-pegawai-BPS-Maros) |
+| **MarClean** | A Windows app that shows what fills the disk and what is safe to delete. | Rust, egui, Windows API | [Download](https://github.com/AmmarTyoPasaribu/MarClean/releases) · [Code](https://github.com/AmmarTyoPasaribu/MarClean) |
+| **Absensi Lab** | One class photo, and everyone in the room is marked present. | Next.js 15, FastAPI, PyTorch | [Code](https://github.com/AmmarTyoPasaribu/skripsi-website-absensi-face-recognition) |
+| **Pettuadae Maros** | An open world game set in a real neighbourhood of Maros, built from map data. | Three.js, WebGL, OpenStreetMap | [Demo](https://pettuadae-maros-mapsmar.vercel.app) · [Code](https://github.com/AmmarTyoPasaribu/Pettuadae-Maros-MapsMaR) |
+| **MarSend** | Send files between a phone and a laptop with one scan, without a cable, an account, or an app on the phone. | Rust, Tauri 2, WebRTC | [Demo](https://marsend.vercel.app) |
+| **SafeNurse** | Patient safety incident reporting for hospitals, guided by an AI chat assistant. | Next.js 16, TypeScript, Tailwind CSS 4 | [Demo](https://safenurse-testing-mar.vercel.app) · [Code](https://github.com/AmmarTyoPasaribu/SafeNurseTestingMar) |
+| **Desa Bangkalaloe** | The official website of a village in Jeneponto: its history, its people, and its businesses. | Next.js 16, TypeScript, Tailwind CSS 4 | [Demo](https://desabangkalaloe.vercel.app) · [Code](https://github.com/AmmarTyoPasaribu/desabangkalaloe) |
+| **Fotbar Bareng MaR** | A photo booth for up to eight friends in different cities, on one strip. | Next.js 16, WebRTC, MediaPipe | [Demo](https://photobooth-mar.vercel.app) · [Code](https://github.com/AmmarTyoPasaribu/Photobooth-MaR) |
+| **PianoMaR** | A concert piano in the browser, played with a keyboard, a touch screen, or a real MIDI keyboard. | Next.js, Web Audio API, Web MIDI API | [Demo](https://pianomar.vercel.app) · [Code](https://github.com/AmmarTyoPasaribu/pianoMaR) |
+| **MaRgames** | Forty browser games that open instantly and still work offline. | JavaScript, Canvas 2D, Web Audio API | [Demo](https://margames.vercel.app) · [Code](https://github.com/AmmarTyoPasaribu/MaRgames) |
+| **SIMKP BPS Maros** | Shows which employees are due for a promotion or a pay rise, and the last day to process it. | Next.js 16, PostgreSQL, TypeScript | [Demo](https://monitoring-kp-kgb-bps-maros.vercel.app) |
+| **SILABU** | Service queue and digital guest book for the statistics desk at BPS Maros. | Next.js 15, Supabase Realtime, TypeScript | [Demo](https://antrean-bps-maros.vercel.app) · [Code](https://github.com/AmmarTyoPasaribu/Antrean-BPS-Maros) |
+| **QR Code MaR** | Good-looking QR codes that are test-scanned before you download them. | Next.js 16, Canvas 2D, SVG | [Demo](https://qrcodemar.vercel.app) · [Code](https://github.com/AmmarTyoPasaribu/QRcode-MaR) |
+| **Buku Tamu PST** | A digital guest book that replaces the paper one at the BPS Maros service desk. | JavaScript, Google Apps Script, Google Sheets | Used at the office |
+| **MaRnime** | Find anime, follow the airing schedule, and keep track of what you have watched. | Next.js 16, AniList GraphQL, Supabase | [Demo](https://marnime.vercel.app) · [Code](https://github.com/AmmarTyoPasaribu/MaRnime) |
+| **MaRilmu** | Quran, prayer times, qibla, and daily prayers in one quiet place, with no ads and no account. | Next.js 16, TypeScript, equran.id API | [Demo](https://marilmu.vercel.app) · [Code](https://github.com/AmmarTyoPasaribu/MaRilmu) |
+| **R&R ShoeStore** | An online shoe store that learns which shoes are popular from what shoppers do. | React 18, Flask, Pandas | [Code](https://github.com/AmmarTyoPasaribu/RandR-ShoeStore) |
+| **MaRental** | Vehicle rental with an optional driver, from a pedicab to an aeroplane. | Laravel 10, PHP 8.2, Supabase | [Demo](https://marental.onrender.com) · [Code](https://github.com/AmmarTyoPasaribu/MaRental) |
+| **MaRticle Design** | Design fire, snow, or a galaxy in the browser, then take the code with you. | JavaScript, Canvas 2D, HTML | [Demo](https://marticle-design.vercel.app) · [Code](https://github.com/AmmarTyoPasaribu/MaRticle-Design) |
+| **GrabMaR** | A daily income calculator for online drivers, from digital wallets to the last banknote. | JavaScript, Vercel Functions, Supabase | [Demo](https://grabmar.vercel.app) · [Code](https://github.com/AmmarTyoPasaribu/GrabMaR) |
+| **MaR Interview** | Score job interviews with the same questions for everyone, and compare the results fairly. | JavaScript, Vercel Functions, Supabase | [Demo](https://mar-interview.vercel.app) · [Code](https://github.com/AmmarTyoPasaribu/MaR-Interview) |
+| **ArsipMaR** | One place for notes, email accounts, and the projects tied to them. | Next.js 16, Supabase, JWT | [Demo](https://arsipmar.vercel.app) · [Code](https://github.com/AmmarTyoPasaribu/arsipMaR) |
 
-<img width="80%" src="https://streak-stats.demolab.com/?user=ammartyopasaribu&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=6e7681" alt="GitHub Streak"/>
-
-</div>
-
----
-
-<!-- Activity Graph -->
-## 📈 Contribution Graph
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ammartyopasaribu&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&area_color=1f6feb&hide_border=true&custom_title=Contribution%20Activity)](https://github.com/ammartyopasaribu)
-
-</div>
-
----
-
-<!-- Connect Section -->
-## 🤝 Let's Connect!
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-ammartyopasaribu-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ammartyopasaribu)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ammartyopasaribu)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ammartyopasaribu)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ammartyopasaribu@gmail.com)
-
-</div>
-
----
+</details>
 
 <div align="center">
 
-<!-- Profile Views Counter -->
-![Profile Views](https://komarev.com/ghpvc/?username=ammartyopasaribu&color=1f6feb&style=for-the-badge&label=PROFILE+VIEWS)
+<h3><img src="assets/heading-toolbox.webp" height="79" alt="Toolbox"></h3>
 
-<!-- Quote -->
-> *"The only way to do great work is to love what you do."* — Steve Jobs
+<img src="assets/toolbox-1.webp" width="405" alt="Interface: Next.js, React, TypeScript, JavaScript, Tailwind CSS, HTML and CSS">
+<img src="assets/toolbox-2.webp" width="405" alt="Server and database: Node.js, Python, Supabase, PostgreSQL, Rust, Laravel and PHP">
+<img src="assets/toolbox-3.webp" width="405" alt="AI and data: language models, computer vision, PyTorch, Pandas, QGIS, Excel and Google Sheets">
+<img src="assets/toolbox-4.webp" width="405" alt="Graphics and tools: Three.js, WebRTC, Vercel, Git and GitHub, Android Studio, Figma">
 
-<!-- Footer Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=120&section=footer"/>
+<h3><img src="assets/heading-activity.webp" height="79" alt="Activity"></h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=AmmarTyoPasaribu&hide_border=true&background=00000000&stroke=5b4d3d&ring=ffd84d&fire=ff8f6b&currStreakLabel=ffb197&sideLabels=ffb197&currStreakNum=fbf1e1&sideNums=fbf1e1&dates=cbbba6">
+  <img src="https://streak-stats.demolab.com/?user=AmmarTyoPasaribu&hide_border=true&background=00000000&stroke=cfbd9f&ring=b92d26&fire=b92d26&currStreakLabel=b1281f&sideLabels=b1281f&currStreakNum=2a1c12&sideNums=2a1c12&dates=6b5745" width="640" alt="Contributions and streak on GitHub">
+</picture>
+
+<h3><img src="assets/heading-connect.webp" height="79" alt="Let's work together"></h3>
+
+Open to **full stack**, **software engineering**, and **data** roles.<br>
+Write to me at [ammar123tyo12@gmail.com](mailto:ammar123tyo12@gmail.com) or see everything on my [portfolio](https://ammar-tyo-pasaribu-portfolio.vercel.app).
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=ammartyopasaribu&style=flat-square&color=b92d26&label=profile+views" alt="Profile views">
 
 </div>
